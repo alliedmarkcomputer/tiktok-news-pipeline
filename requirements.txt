@@ -1,0 +1,23 @@
+# TikTok News Video Pipeline - Dependencies
+
+# Core
+pyyaml>=6.0
+Pillow>=9.0
+numpy>=1.20
+
+# Script generation
+anthropic>=0.30.0
+
+# Voice synthesis
+edge-tts>=6.1.0           # Free TTS fallback (always works)
+# chatterbox-tts           # GPU-based voice cloning (optional, uncomment if GPU available)
+
+# Captions
+openai-whisper>=20230918   # Speech-to-text for captions
+# Alternative: faster-whisper for lower memory usage
+
+# Video
+# moviepy>=1.0.3           # Optional, ffmpeg handles most video work
+
+# SadTalker dependencies (optional - install separately)
+# See README.md for SadTalker setup

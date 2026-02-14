@@ -1,0 +1,51 @@
+# TikTok News Video Pipeline Configuration
+
+# Paths
+avatar_image: "assets/avatar.png"
+voice_sample: "assets/voice_sample.wav"
+output_dir: "output"
+temp_dir: "temp"
+
+# Script settings
+script_style: "news_finance"    # news anchor / finance bro tone
+max_duration_seconds: 60        # target ~60s video for TikTok
+target_wpm: 170                 # words per minute for timing estimates
+
+# Voice settings
+tts_engine: "auto"              # "chatterbox", "edge", or "auto" (try chatterbox, fallback to edge)
+edge_tts_voice: "en-US-GuyNeural"  # Edge TTS voice to use as fallback
+
+# Avatar settings
+avatar_engine: "auto"           # "sadtalker", "simple", or "auto"
+avatar_zoom: 1.2                # zoom factor for avatar in frame
+avatar_y_offset: 200            # pixels from top
+
+# Video settings
+resolution: [1080, 1920]        # vertical TikTok [width, height]
+fps: 25
+background_color: "#1a1a2e"
+background_gradient: true
+gradient_top: "#0f0c29"
+gradient_bottom: "#302b63"
+
+# Caption settings
+caption_font_size: 52
+caption_color: "#ffffff"
+caption_bg_color: "#000000"
+caption_bg_opacity: 0.7
+caption_y_position: 0.72        # fraction from top (bottom third)
+caption_max_width: 0.85         # fraction of video width
+caption_style: "word_highlight" # "full_line" or "word_highlight"
+
+# Banner / topic overlay
+show_topic_banner: true
+banner_font_size: 32
+banner_color: "#ff4444"
+banner_text_color: "#ffffff"
+
+# Background music
+bgm_path: "assets/bgm.mp3"
+bgm_volume: 0.08               # very low background music
+
+# API (reads from environment variable)
+anthropic_api_key: "${ANTHROPIC_API_KEY}"
